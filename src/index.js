@@ -4,10 +4,22 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
+var sobj={
+  rno:233,
+  sname:"gobal",
+  mark:98,
+  rank:4,
+  grade:"outstanding",
+  location:"karur",
+  issingle:true,
+  aadharr:12345678999
+}
+
+
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <App data={sobj}/>
   </React.StrictMode>
 );
 
